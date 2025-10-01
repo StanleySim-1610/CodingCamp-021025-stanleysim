@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Todo List</h1>
+
+
+    <form id="todo-form">
+      <input type="text" id="task-input" placeholder="Add a task..." required>
+      <input type="date" id="date-input" required>
+      <button type="submit">+</button>
+    </form>
+
+    <div class="controls">
+    
+      <select id="filter">
+        <option value="all">All</option>
+        <option value="completed">Completed</option>
+        <option value="pending">Pending</option>
+      </select>
+      <button type="button" onclick="applyFilter()">Filter</button>
+
+   
+      <button id="delete-all" type="button">Delete All</button>
+      <button onclick="testJS()">ngecek js</button>
+
+    </div>
+
+
+    <table>
+      <thead>
+        <tr>
+          <th>Task</th>
+          <th>Due Date</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="todo-table">
+        <tr>
+          <td colspan="4" style="text-align:center; color:gray;">No task found</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+
+  <script src="js/script.js"></script>
+</body>
+</html>
